@@ -1,0 +1,45 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background: #0f172a;
+  color: white;
+}
+
+header {
+  text-align: center;
+  padding: 80px 20px;
+  background: linear-gradient(135deg, #020617, #1e293b);
+}
+
+.btn {
+  display: inline-block;
+  padding: 12px 25px;
+  background: gold;
+  color: black;
+  text-decoration: none;
+  margin-top: 15px;
+  border-radius: 25px;
+}
+
+section {
+  padding: 40px 20px;
+}
+
+select, button {
+  width: 100%;
+  padding: 10px;
+  margin-top: 10px;
+}
+
+button {
+  background: gold;
+  border: none;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  background: #020617;
+}

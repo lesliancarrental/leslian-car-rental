@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Leslian Car Rental | With Driver Only</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>Leslian Car Rental</h1>
+  <p>Premium Car Rental with Driver Only</p>
+  <a href="#calculator" class="btn">Get Instant Rate</a>
+</header>
+
+<section class="about">
+  <h2>Why Choose Us</h2>
+  <ul>
+    <li>✔️ Professional Drivers</li>
+    <li>✔️ No Self-Drive</li>
+    <li>✔️ Comfortable & Safe Trips</li>
+  </ul>
+</section>
+
+<section id="calculator">
+  <h2>Rate Calculator</h2>
+
+  <label>Pickup Location</label>
+  <select id="pickup">
+    <option>Metro Manila</option>
+    <option>Laguna</option>
+  </select>
+
+  <label>Destination</label>
+  <select id="destination">
+    <option>Laguna</option>
+    <option>Batangas</option>
+  </select>
+
+  <label>Vehicle</label>
+  <select id="vehicle">
+    <option value="sedan">Sedan</option>
+    <option value="innova">Innova</option>
+  </select>
+
+  <button onclick="calculateRate()">Get Rate</button>
+
+  <div id="result"></div>
+</section>
+
+<footer>
+  <p>📞 Book via Messenger | Car Rental with Driver Only</p>
+</footer>
+
+<a href="https://m.me/lesliancarrental" class="btn">
+  Book via Messenger
+</a>
+
+
+<script src="script.js"></script>
+</body>
+</html>
